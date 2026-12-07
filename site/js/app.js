@@ -404,7 +404,7 @@ function vProduct(id){
     <div class="rv-sum"><div class="rv-big"><b>${rc?r.toFixed(2):'—'}</b><span>${t('out_of_5')}</span>${stars(r)}<small>${t('bayes_note')}</small></div>
       <div class="rv-bars">${dist.map((n,i)=>`<div><span>${5-i}★</span><i><b style="width:${rc?Math.round(n/Math.max(1,rc)*100):0}%"></b></i><span>${num(n)}</span></div>`).join('')}</div></div>
     <div class="rv-list">${mine.map(m=>reviewItem(m.name, m.stars, m.text, m.t, m.variant, !ONLINE() || !!(S.user && m.uid===S.user.uid))).join('')}${REAL()?(mine.length?'':`<p class="muted">${V('Chưa có đánh giá nào. Hãy là người đầu tiên chia sẻ cảm nhận sau khi nhận hàng.','No reviews yet. Be the first to share after your order arrives.')}</p>`):sampleReviews(p).map(s=>reviewItem(s.name,s.stars,s.text,s.t,s.variant)).join('')}</div>
-    <p class="muted small">${t('sample_note')}</p></section>
+    ${REAL()?'':`<p class="muted small">${t('sample_note')}</p>`}</section>
   ${(l=>l.length?section(t('more_from_shop'), '', grid(l,{cls:'g5'})):'')(allProducts().filter(x=>x.shop===p.shop&&x.id!==p.id).slice(0,5))}
   ${(l=>l.length?section(t('same_region'), '', grid(l,{cls:'g5'})):'')(allProducts().filter(x=>x.pl===p.pl&&x.shop!==p.shop).slice(0,5))}
   </div></section>`;
