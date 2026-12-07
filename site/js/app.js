@@ -138,8 +138,8 @@ function chrome(){
   $('#ftr').innerHTML = `<div class="wrap fgrid">
     <div><h4>${t('f_care')}</h4><a href="#help">${t('help_center')}</a><a href="#account-orders">${t('track_order')}</a><a href="#policy-refund">${t('refund_policy')}</a><a href="#help">${t('contact_us')}</a><p class="fcontact"><a href="tel:${HV_CONTACT.tel}">${A.icon('phone')} ${HV_CONTACT.phone}</a><a href="${HV_CONTACT.zalo}" target="_blank" rel="noopener"><img class="zl-ic sm" src="img/zalo-w.png" alt="Zalo" width="18" height="18"> ${HV_CONTACT.phone}</a><a href="mailto:${HV_CONTACT.email}">${A.icon('mail')} ${HV_CONTACT.email}</a></p></div>
     <div><h4>${t('f_about')}</h4><a href="#about">${t('about_us')}</a><a href="#policy-terms">${t('terms')}</a><a href="#policy-privacy">${t('privacy')}</a><a href="#sell">${t('sell_with_us')}</a><a href="#blog">${t('nav_blog')}</a></div>
-    <div><h4>${t('f_paylogos')}</h4><div class="logos">${['vietqr','momo','zalopay','vnpay','napas','visa','mastercard','jcb'].map(k=>logo(k)).join('')}<span class="lgo cod" title="${t('pay_cod')}">${A.icon('wallet')}<b>COD</b></span></div>
-      <h4>${t('f_ship')}</h4><div class="logos">${['spx','grab','ghn','viettelpost','vnpost','ahamove'].map(k=>logo(k)).join('')}</div></div>
+    <div><h4>${t('f_paylogos')}</h4><div class="logos">${['vietqr','momo','vnpay','napas','visa','mastercard','jcb'].map(k=>logo(k)).join('')}<span class="lgo cod" title="${t('pay_cod')}">${A.icon('wallet')}<b>COD</b></span></div>
+      <h4>${t('f_ship')}</h4><div class="logos">${['spx','grab'].map(k=>logo(k)).join('')}</div></div>
     <div><h4>${t('f_news')}</h4><p class="muted">${t('f_news_p')}</p><form data-form="newsletter" class="nl"><input type="email" required placeholder="email@example.com" aria-label="Email"><button class="btn">${t('subscribe')}</button></form></div>
   </div><div class="wrap fbot"><span>© 2026 Họa Vân</span><span>${t('f_tag')}</span></div>`;
   paintBadges();
