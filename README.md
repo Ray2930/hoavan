@@ -60,4 +60,4 @@ Render Dashboard → service **hoavan** → Settings → Custom Domains → thê
 
 ## Bảo mật đã có
 
-Mật khẩu băm bcrypt · cookie phiên HttpOnly + SameSite · chống CSRF bằng header riêng · giới hạn số lần đăng nhập/OTP/PIN · quản trị bắt buộc 2FA + PIN, tự khoá sau 15 phút · giấy tờ KYC chỉ chủ shop và quản trị xem được · server kiểm tra quyền trên từng thay đổi · giá và tồn kho do server quyết định.
+Mật khẩu băm bcrypt · cookie phiên HttpOnly + SameSite · chống CSRF bằng header riêng · giới hạn số lần đăng nhập/OTP/PIN · quản trị bắt buộc 2FA + PIN, tự khoá sau 5 phút không thao tác · giấy tờ KYC chỉ chủ shop và quản trị xem được · server kiểm tra quyền trên từng thay đổi · giá và tồn kho do server quyết định.
