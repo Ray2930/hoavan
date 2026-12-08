@@ -13,7 +13,7 @@ tr2_h:['Đổi trả tối đa trong 5 ngày','Returns within 5 days','5天内�
 tr3_h:['Giao tận nơi','Doorstep delivery','送货上门','문앞 배송','Доставка до двери'],
 tr3_p:['Giao toàn quốc qua SPX, GrabExpress hoặc nhận tại cửa hàng người bán.','Nationwide via SPX, GrabExpress or pickup at the seller’s store.','通过SPX、GrabExpress全国配送，或到卖家门店自提。','SPX, GrabExpress 전국 배송 또는 판매자 매장 픽업.','По всей стране: SPX, GrabExpress или самовывоз из магазина продавца.'],
 tr4_h:['Thanh toán thuận tiện, nhanh chóng','Fast, convenient payment','支付便捷快速','빠르고 편리한 결제','Удобная и быстрая оплата'],
-tr4_p:['VietQR, ví MoMo/ZaloPay, thẻ Visa/Mastercard/JCB hoặc COD.','VietQR, MoMo/ZaloPay wallets, Visa/Mastercard/JCB cards or COD.','VietQR、MoMo/ZaloPay钱包、Visa/Mastercard/JCB卡或货到付款。','VietQR, MoMo/ZaloPay, Visa/Mastercard/JCB 카드 또는 착불.','VietQR, кошельки MoMo/ZaloPay, карты Visa/Mastercard/JCB или наложенный платёж.'],
+tr4_p:['VietQR, ví MoMo, thẻ Visa/Mastercard/JCB hoặc COD.','VietQR, MoMo wallets, Visa/Mastercard/JCB cards or COD.','VietQR、MoMo钱包、Visa/Mastercard/JCB卡或货到付款。','VietQR, MoMo, Visa/Mastercard/JCB 카드 또는 착불.','VietQR, кошельки MoMo, карты Visa/Mastercard/JCB или наложенный платёж.'],
 reco_near:['Gần bạn · {p}','Near you · {p}','离你近 · {p}','가까운 곳 · {p}','Рядом · {p}'],
 reco_region:['Cùng vùng miền với bạn','From your region','与你同一地区','같은 지역','Из вашего региона'],
 reco_geo:['Đặc sản gần {p} và cùng vùng miền — sau khi bạn xem, tìm kiếm, gợi ý sẽ theo sở thích của bạn.','Specialties near {p} and your region — after you browse and search, picks follow your interests.','{p}附近及同地区特产——浏览和搜索后将按你的兴趣推荐。','{p} 근처와 같은 지역의 특산품 — 둘러보고 검색하면 취향에 맞춰 추천합니다.','Деликатесы рядом с {p} и в вашем регионе — после просмотров и поиска подборка подстроится под вас.'],

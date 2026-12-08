@@ -181,7 +181,7 @@ pay_cod:['Thanh toán khi nhận hàng (COD)','Cash on delivery (COD)','货到�
 pay_cod_p:['Trả tiền mặt cho nhân viên giao hàng.','Pay the courier in cash.','现金付给快递员。','배송 기사에게 현금 결제.','Оплата курьеру наличными.'],
 pay_cod_no:['Chỉ áp dụng cho đơn dưới 500.000₫','Only for orders under 500,000₫','仅适用于50万越盾以下订单','50만₫ 미만 주문만 가능','Только для заказов до 500 000 ₫'],
 pay_qr:['Chuyển khoản QR / ví điện tử','QR transfer / e-wallet','二维码转账／电子钱包','QR 이체 / 전자지갑','QR-перевод / электронный кошелёк'],
-pay_qr_p:['VietQR, MoMo, ZaloPay. Có QR ngay sau khi đặt.','VietQR, MoMo, ZaloPay. QR shown right after ordering.','VietQR、MoMo、ZaloPay，下单后显示二维码。','VietQR, MoMo, ZaloPay. 주문 직후 QR 표시.','VietQR, MoMo, ZaloPay. QR сразу после заказа.'],
+pay_qr_p:['VietQR, MoMo. Có QR ngay sau khi đặt.','VietQR, MoMo. QR shown right after ordering.','VietQR、MoMo，下单后显示二维码。','VietQR, MoMo. 주문 직후 QR 표시.','VietQR, MoMo. QR сразу после заказа.'],
 pay_card:['Thẻ ATM / Visa / Mastercard','Bank card / Visa / Mastercard','银行卡／Visa／万事达','ATM 카드 / Visa / Mastercard','Банковская карта / Visa / Mastercard'],
 pay_card_p:['Thanh toán qua cổng của ngân hàng, Họa Vân không lưu số thẻ.','Paid via the bank\'s gateway; Họa Vân never stores card numbers.','通过银行支付网关付款，Họa Vân 不保存卡号。','은행 결제창에서 결제하며 Họa Vân는 카드 번호를 저장하지 않습니다.','Оплата через шлюз банка; Họa Vân не хранит номера карт.'],
 pay_cod_s:['COD','COD','货到付款','착불','Наложенный платёж'],pay_qr_s:['QR / ví','QR / wallet','二维码／钱包','QR / 지갑','QR / кошелёк'],pay_card_s:['Thẻ','Card','银行卡','카드','Карта'],
